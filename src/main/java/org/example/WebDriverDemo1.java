@@ -10,6 +10,10 @@ public class WebDriverDemo1 {
         /* Test case:
         1) open gitHub.com
         2) click on sign in button
+        3) enter a userName
+        4) enter a password
+        5) click on green sign in button
+        6) close the webPage
          */
         WebDriver driver = new EdgeDriver();
         driver.get("https://github.com/");
