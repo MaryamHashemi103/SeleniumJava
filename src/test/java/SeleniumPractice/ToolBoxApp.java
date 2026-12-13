@@ -9,7 +9,7 @@ import java.util.List;
 
 public class ToolBoxApp {
     static void main() {
-        WebDriver driver = new FirefoxDriver();
+        WebDriver driver = new EdgeDriver();
         driver.get("https://practicesoftwaretesting.com/");
         driver.manage().window().maximize();
         driver.findElement(By.xpath("//button[@data-test='nav-categories']")).click();
