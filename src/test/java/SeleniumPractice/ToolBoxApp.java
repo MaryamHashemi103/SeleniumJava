@@ -3,13 +3,14 @@ package SeleniumPractice;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
+import org.openqa.selenium.edge.EdgeDriver;
 import org.openqa.selenium.firefox.FirefoxDriver;
 
 import java.util.List;
 
 public class ToolBoxApp {
     static void main() {
-        WebDriver driver = new FirefoxDriver();
+        WebDriver driver = new EdgeDriver();
         driver.get("https://practicesoftwaretesting.com/");
         driver.manage().window().maximize();
         driver.findElement(By.xpath("//button[@data-test='nav-categories']")).click();
