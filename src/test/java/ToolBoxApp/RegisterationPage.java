@@ -7,11 +7,13 @@ import org.openqa.selenium.support.ui.Select;
 
 import java.time.Duration;
 
-public class RegesterationPage {
+public class RegisterationPage {
    static void main(){
        WebDriver driver = new EdgeDriver();
-       driver.get("https://practicesoftwaretesting.com/");
        driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
+       driver.get("https://practicesoftwaretesting.com/");
+       driver.manage().window().maximize();
+
        driver.findElement(By.cssSelector("a.nav-link[data-test='nav-sign-in']")).click();
        driver.findElement(By.xpath("//a[@data-test='register-link']")).click();
        driver.findElement(By.xpath("//input[@data-test='first-name']")).sendKeys("Sayed Ali");
