@@ -21,8 +21,8 @@ public class HandlingAlerts {
         alert.accept();
 
         //How can we check the delay of displaying this alert? It has defect!!!
-        //driver.findElement(By.xpath("(//button[@type='button'])[3]")).click();
-        //alert.accept();
+        driver.findElement(By.xpath("(//button[@type='button'])[3]")).click();
+        alert.accept();
 
         driver.findElement(By.cssSelector("button#confirmButton")).click();
         System.out.println(alert.getText());
