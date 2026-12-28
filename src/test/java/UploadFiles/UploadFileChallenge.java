@@ -31,10 +31,13 @@ public class UploadFileChallenge {
         String file2 = "C:\\Users\\Install\\Desktop\\site.txt";
         multipleFileInput.sendKeys(file1 + "\n" + file2);
 
-        //Challenge for Uploading multiple files ??
-        WebElement uploadResumBtn = driver.findElement(By.xpath("//button[@id='btn-upload-resume']"));
-        Actions action = new Actions(driver);
-        action.moveToElement(uploadResumBtn).click();
-        //C:\Users\Install\Desktop\site.txt
+        //Challenge for Uploading multiple files
+        WebElement uploadResumBtn = driver.findElement(By.xpath("//input[@id='upload-hidden']"));
+        uploadResumBtn.sendKeys("C:\\Users\\Install\\Desktop\\TopNotch.pdf");
+
+        WebElement browsInput = driver.findElement(By.xpath("//input[@id='upload-filechooser']"));
+        browsInput.sendKeys("C:\\Users\\Install\\Desktop\\site.txt");
+
+
     }
 }
